@@ -4,13 +4,13 @@ public class Dh{
 Scanner sc = new Scanner(System.in);
     
     System.out.print("enter nama");
-    String a =sc.nextLine();
+    String nama =sc.nextLine();
     System.out.print("enter kota");
-    String b =sc.nextLine();
+    String kota =sc.nextLine();
     
     //sout dibutuhkan agar 
     //teks di method tampil
-   System.out.print(kenal(a,b)); 
+   System.out.print(kenal(nama,kota)); 
     
     
   }
