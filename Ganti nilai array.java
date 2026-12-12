@@ -19,9 +19,11 @@ System.out.print("enter indeks yg mau diganti:");
      int hapus =sc.nextInt();
    System.out.print("enter nilai baru:");
    int baru =sc.nextInt();
+   
+     array[hapus] = baru;
+   
    System.out.print("hasil baru:");
    for(int i=0;i<array.length;i++){
-     array[hapus] = baru;
      System.out.print(array[i]+" ");
      
     }
