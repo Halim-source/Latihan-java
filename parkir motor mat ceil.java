@@ -15,14 +15,14 @@ public class Lati{
     int mobil =5000;
   double total =0;
     if (jenis == 1) {
-      total = jam * 2000;
+      total = jam * motor;
       if (jam > 5) {
         total -= 3000;
       }
       System.out.println("motor: Rp" + total);
     } 
     if (jenis == 2) {
-      total = jam * 5000;
+      total = jam * mobil;
       if (jam > 5) {
         total -= 3000;
       }
